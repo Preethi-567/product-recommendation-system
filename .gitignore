@@ -1,0 +1,16 @@
+# Ignore virtual environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Data files
+data/
+*.csv
+
+# Models
+models/
+*.pkl
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
